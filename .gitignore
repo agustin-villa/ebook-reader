@@ -1,0 +1,10 @@
+# Windows clutter
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Icon previews made by tools/make-icon.ps1
+icon-preview*.png
+
+# Library backups (they contain your books)
+*.ebrbackup
